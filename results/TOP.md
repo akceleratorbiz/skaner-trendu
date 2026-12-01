@@ -1,75 +1,75 @@
-# Skaner trendu – 2026-11-28
+# Skaner trendu – 2026-12-01
 
-Regiony: apac, ca, eu, jp, nordic, pl, uk, us | spółek w skanie: 11 648 | płynnych: 7 135
+Regiony: apac, ca, eu, jp, nordic, pl, uk, us | spółek w skanie: 11 655 | płynnych: 6 999
 
 ## Klimat rynku
 | Nazwa regionu | Płynnych | % spółek SMA20>SMA50 | % spółek nad SMA200 | % spółek WST≥60 | % w fazie Zapłon |
 |---|---|---|---|---|---|
-| Polska | 91 | 41% | 57% | 21% | 0% |
-| Skandynawia | 338 | 59% | 64% | 18% | 6% |
-| Europa kontynentalna | 605 | 61% | 54% | 18% | 5% |
-| Wielka Brytania | 454 | 54% | 56% | 13% | 3% |
-| Kanada | 341 | 43% | 50% | 11% | 3% |
-| Japonia | 1418 | 37% | 46% | 9% | 4% |
-| USA | 2767 | 52% | 50% | 8% | 6% |
-| Azja-Pacyfik + Izrael | 1121 | 34% | 28% | 5% | 5% |
+| Europa kontynentalna | 603 | 62% | 59% | 20% | 4% |
+| Polska | 93 | 42% | 62% | 19% | 3% |
+| Skandynawia | 335 | 62% | 69% | 19% | 7% |
+| Wielka Brytania | 447 | 52% | 56% | 15% | 3% |
+| Kanada | 339 | 43% | 51% | 12% | 2% |
+| Japonia | 1417 | 36% | 48% | 10% | 3% |
+| USA | 2765 | 52% | 49% | 9% | 5% |
+| Azja-Pacyfik + Izrael | 1000 | 37% | 34% | 8% | 6% |
 
 ## TOP 30 globalnie
 | Region | Ticker | Nazwa | Faza | Ocena | WST | Fundamenty (0–100) | Wiek trendu (sesje) | Zwrot kwartał |
 |---|---|---|---|---|---|---|---|---|
-| us | MKTX | MarketAxess Holdings Inc. | 3 Trend dojrzały | 99.3 | 98.8 | 100 | 83 | 2% |
-| jp | 7552.T | Happinet Corporation | 3 Trend dojrzały | 98.0 | 96.7 | 100 | 114 | 85% |
-| us | CRVL | CorVel Corporation | 3 Trend dojrzały | 97.1 | 95.2 | 100 | 73 | 35% |
-| nordic | ORNBV.HE | Orion Oyj | 3 Trend dojrzały | 96.7 | 94.5 | 100 | 106 | 31% |
-| eu | CCC3.DE | The Coca-Cola Company | 3 Trend dojrzały | 96.2 | 93.6 | 100 | 141 | 17% |
-| us | IBEX | IBEX Limited | 3 Trend dojrzały | 95.8 | 93.0 | 100 | 142 | 54% |
-| nordic | APOTEA.ST | Apotea AB (publ) | 3 Trend dojrzały | 95.2 | 92.0 | 100 | 60 | 35% |
-| eu | SOON.SW | Sonova Holding AG | 3 Trend dojrzały | 94.6 | 91.0 | 100 | 133 | 25% |
-| pl | LPP.WA | LPP SA | 3 Trend dojrzały | 94.6 | 91.0 | 100 | 83 | 36% |
-| us | ASO | Academy Sports and Outdoors, Inc. | 3 Trend dojrzały | 94.5 | 90.8 | 100 | 46 | 70% |
-| eu | NWL.MI | NewPrinces S.p.A. | 3 Trend dojrzały | 93.6 | 89.3 | 100 | 51 | 62% |
-| us | CON | Concentra Group Holdings Parent, Inc. | 3 Trend dojrzały | 93.2 | 88.6 | 100 | 145 | 27% |
-| nordic | BAHN-B.ST | Bahnhof AB (publ) | 3 Trend dojrzały | 93.1 | 88.5 | 100 | 42 | 4% |
-| uk | ROR.L | Rotork plc | 2 Rozpęd | 93.0 | 88.3 | 100 | 39 | 2% |
-| nordic | HLUN-B.CO | H. Lundbeck A/S | 3 Trend dojrzały | 92.9 | 88.2 | 100 | 60 | 38% |
-| ca | NWC.TO | The North West Company Inc. | 3 Trend dojrzały | 92.4 | 87.4 | 100 | 49 | 21% |
-| uk | BME.L | B&M European Value Retail plc | 3 Trend dojrzały | 92.4 | 87.4 | 100 | 124 | 48% |
-| nordic | SHOT.ST | Scandic Hotels Group AB (publ) | 3 Trend dojrzały | 91.8 | 86.3 | 100 | 65 | 19% |
-| us | ADMA | ADMA Biologics, Inc. | 3 Trend dojrzały | 91.8 | 86.3 | 100 | 99 | 52% |
-| uk | 0NOF.L | The Procter & Gamble Company | 3 Trend dojrzały | 91.4 | 85.6 | 100 | 47 | 19% |
-| us | CLMB | Climb Global Solutions, Inc. | 3 Trend dojrzały | 90.8 | 84.7 | 100 | 122 | 55% |
-| us | OPCH | Option Care Health, Inc. | 2 Rozpęd | 90.5 | 84.1 | 100 | 38 | 33% |
-| eu | LKFT.AS | Lakefront Biotherapeutics NV | 3 Trend dojrzały | 90.3 | 83.9 | 100 | 49 | 33% |
-| us | PG | The Procter & Gamble Company | 3 Trend dojrzały | 90.3 | 83.9 | 100 | 45 | 21% |
-| eu | EMMN.SW | Emmi AG | 2 Rozpęd | 90.1 | 83.5 | 100 | 32 | 20% |
-| ca | DOL.TO | Dollarama Inc. | 2 Rozpęd | 90.0 | 83.3 | 100 | 33 | 27% |
-| jp | 9766.T | Konami Group Corporation | 3 Trend dojrzały | 89.9 | 83.2 | 100 | 80 | 38% |
-| jp | 7832.T | BANDAI NAMCO Holdings Inc. | 3 Trend dojrzały | 89.6 | 82.6 | 100 | 97 | 32% |
-| uk | AT.L | Ashtead Technology Holdings Plc | 3 Trend dojrzały | 89.4 | 82.3 | 100 | 41 | 77% |
-| us | AES | The AES Corporation | 3 Trend dojrzały | 89.2 | 98.6 | 75 | 143 | 3% |
+| us | MKTX | MarketAxess Holdings Inc. | 3 Trend dojrzały | 99.3 | 98.8 | 100 | 84 | 2% |
+| jp | 7552.T | Happinet Corporation | 3 Trend dojrzały | 97.5 | 95.9 | 100 | 116 | 84% |
+| us | CRVL | CorVel Corporation | 3 Trend dojrzały | 97.2 | 95.4 | 100 | 74 | 35% |
+| eu | NWL.MI | NewPrinces S.p.A. | 3 Trend dojrzały | 95.8 | 93.0 | 100 | 54 | 69% |
+| us | IBEX | IBEX Limited | 3 Trend dojrzały | 95.8 | 93.0 | 100 | 143 | 53% |
+| uk | ROR.L | Rotork plc | 3 Trend dojrzały | 95.3 | 92.1 | 100 | 42 | 2% |
+| nordic | APOTEA.ST | Apotea AB (publ) | 3 Trend dojrzały | 94.9 | 91.5 | 100 | 63 | 34% |
+| pl | LPP.WA | LPP SA | 3 Trend dojrzały | 94.6 | 91.0 | 100 | 86 | 38% |
+| uk | BME.L | B&M European Value Retail plc | 3 Trend dojrzały | 94.2 | 90.3 | 100 | 127 | 55% |
+| eu | SOON.SW | Sonova Holding AG | 3 Trend dojrzały | 94.1 | 90.1 | 100 | 136 | 25% |
+| nordic | HLUN-B.CO | H. Lundbeck A/S | 3 Trend dojrzały | 93.9 | 89.9 | 100 | 63 | 38% |
+| eu | CCC3.DE | The Coca-Cola Company | 3 Trend dojrzały | 93.9 | 89.8 | 100 | 144 | 15% |
+| nordic | ORNBV.HE | Orion Oyj | 3 Trend dojrzały | 93.5 | 89.2 | 100 | 109 | 26% |
+| nordic | BAHN-B.ST | Bahnhof AB (publ) | 3 Trend dojrzały | 93.5 | 89.1 | 100 | 45 | 4% |
+| us | CON | Concentra Group Holdings Parent, Inc. | 3 Trend dojrzały | 93.1 | 88.5 | 100 | 146 | 28% |
+| nordic | SHOT.ST | Scandic Hotels Group AB (publ) | 3 Trend dojrzały | 93.0 | 88.4 | 100 | 68 | 20% |
+| us | ASO | Academy Sports and Outdoors, Inc. | 3 Trend dojrzały | 92.2 | 87.0 | 100 | 47 | 63% |
+| nordic | AMBEA.ST | Ambea AB (publ) | 3 Trend dojrzały | 91.7 | 86.2 | 100 | 75 | 19% |
+| eu | LKFT.AS | Lakefront Biotherapeutics NV | 3 Trend dojrzały | 91.6 | 86.0 | 100 | 52 | 33% |
+| uk | 0NOF.L | The Procter & Gamble Company | 3 Trend dojrzały | 91.6 | 86.0 | 100 | 49 | 18% |
+| us | EXPO | Exponent, Inc. | 2 Rozpęd | 90.9 | 84.9 | 100 | 29 | 29% |
+| ca | NWC.TO | The North West Company Inc. | 3 Trend dojrzały | 90.7 | 84.5 | 100 | 50 | 19% |
+| jp | 9766.T | Konami Group Corporation | 3 Trend dojrzały | 90.6 | 84.4 | 100 | 82 | 39% |
+| us | PG | The Procter & Gamble Company | 3 Trend dojrzały | 90.4 | 84.0 | 100 | 46 | 20% |
+| us | OPCH | Option Care Health, Inc. | 2 Rozpęd | 90.2 | 83.7 | 100 | 39 | 35% |
+| eu | EMMN.SW | Emmi AG | 2 Rozpęd | 90.1 | 83.5 | 100 | 35 | 19% |
+| ca | DOL.TO | Dollarama Inc. | 2 Rozpęd | 89.9 | 83.2 | 100 | 34 | 27% |
+| us | ADMA | ADMA Biologics, Inc. | 3 Trend dojrzały | 89.9 | 83.2 | 100 | 100 | 46% |
+| eu | LOTB.BR | Lotus Bakeries NV | 2 Rozpęd | 89.4 | 82.4 | 100 | 32 | 16% |
+| uk | UU.L | United Utilities Group PLC | 2 Rozpęd | 89.3 | 82.1 | 100 | 37 | 16% |
 
 ## Zapłon – świeże starty z jakością
 | Region | Ticker | Nazwa | WST 21s (start) | Fundamenty (0–100) | Wiek trendu (sesje) |
 |---|---|---|---|---|---|
-| us | MIAX | Miami International Holdings, Inc. | 89.6 | 100 | 7 |
-| us | CMG | Chipotle Mexican Grill, Inc. | 88.6 | 100 | 8 |
-| eu | PHN.MI | Pharmanutra S.p.A. | 88.4 | 100 | 10 |
-| us | TGT | Target Corporation | 87.5 | 100 | 10 |
-| us | MGM | MGM Resorts International | 87.3 | 100 | 3 |
-| uk | 0Q1S.L | Verizon Communications Inc. | 87.2 | 100 | 5 |
-| us | GRDN | Guardian Pharmacy Services, Inc. | 85.2 | 100 | 10 |
-| us | VZ | Verizon Communications Inc. | 84.6 | 100 | 4 |
-| apac | 2282.HK | MGM China Holdings Limited | 84.1 | 100 | 9 |
-| eu | BION.SW | BB Biotech AG | 83.3 | 100 | 10 |
-| us | TMDX | TransMedics Group, Inc. | 79.4 | 100 | 5 |
-| apac | 192820.KS | Cosmax, Inc. | 75.8 | 100 | 1 |
-| us | EVC | Entravision Communications Corporation | 75.6 | 100 | 9 |
-| nordic | ATT.ST | Attendo AB (publ) | 75.4 | 100 | 5 |
-| us | TMUS | T-Mobile US, Inc. | 75.4 | 100 | 4 |
-| eu | FGR.PA | Eiffage SA | 75.2 | 100 | 8 |
-| jp | 4722.T | Future Corporation | 74.9 | 100 | 8 |
-| apac | 6823.HK | HKT Trust and HKT Limited | 74.6 | 100 | 7 |
-| us | ATEN | A10 Networks, Inc. | 71.9 | 100 | 6 |
-| apac | 3288.HK | Foshan Haitian Flavouring and Food Company Ltd. | 71.0 | 100 | 4 |
+| uk | GAMA.L | Gamma Communications plc | 95.2 | 100 | 3 |
+| us | MIAX | Miami International Holdings, Inc. | 93.1 | 100 | 8 |
+| us | MGM | MGM Resorts International | 89.2 | 100 | 4 |
+| us | CMG | Chipotle Mexican Grill, Inc. | 88.1 | 100 | 9 |
+| us | VZ | Verizon Communications Inc. | 86.9 | 100 | 5 |
+| pl | NEU.WA | NEUCA S.A. | 82.7 | 100 | 3 |
+| apac | 192820.KS | Cosmax, Inc. | 81.8 | 100 | 3 |
+| us | ATEN | A10 Networks, Inc. | 80.0 | 100 | 7 |
+| nordic | ATT.ST | Attendo AB (publ) | 78.9 | 100 | 8 |
+| us | TMDX | TransMedics Group, Inc. | 78.9 | 100 | 6 |
+| uk | 0Q1S.L | Verizon Communications Inc. | 77.5 | 100 | 7 |
+| us | EVC | Entravision Communications Corporation | 75.6 | 100 | 10 |
+| us | TMUS | T-Mobile US, Inc. | 74.7 | 100 | 5 |
+| apac | MAXO.TA | Max Stock Ltd. | 71.9 | 100 | 2 |
+| jp | 4481.T | Base Co., Ltd. | 68.8 | 100 | 2 |
+| jp | 4722.T | Future Corporation | 68.6 | 100 | 10 |
+| apac | STRS.TA | Strauss Group Ltd. | 67.9 | 100 | 1 |
+| eu | DTE.DE | Deutsche Telekom AG | 66.0 | 100 | 5 |
+| apac | 3288.HK | Foshan Haitian Flavouring and Food Company Ltd. | 63.9 | 100 | 6 |
+| us | PTRN | Pattern Group Inc. | 62.3 | 100 | 7 |
 
 Pełne dane: `SKANER_GLOBALNY.xlsx` i `regiony/`. Materiał analityczny, nie rekomendacja.
